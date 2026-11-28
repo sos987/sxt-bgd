@@ -11,4 +11,5 @@ pip install playwright && playwright install chromium
 
 Run:
 python sxxt_search.py # one pass
+
 python sxxt_search.py --every 24h # repeat
