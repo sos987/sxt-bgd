@@ -30,7 +30,7 @@ AUTOMATIC     = True                                     # only automatic transm
 PARALLEL      = 2                                        # simultaneous requests
 DELAY_MS      = 300                                      # pause before each request
 # 5 parallel without pause triggered HTTP 403 (rate limit); 2 + 300 ms is safe.
-TOP_N         = 10                     # cheapest hits shown per duration
+TOP_N         = 5                     # cheapest hits shown per duration
 OUT_DIR       = Path("sixt_results")
 VERBOSE       = True     # True: every search is printed on screen; False: only to scan.log
                          # (retries/errors are always shown). --quiet sets this to False.
