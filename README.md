@@ -7,9 +7,12 @@ two at a time. ~550 searches (3 months x 6 durations) take about 4-6 minutes.
 Requires python.
 
 Setup:
+
 pip install playwright && playwright install chromium
 
+
 Run:
+
 python sxxt_search.py # one pass
 
 python sxxt_search.py --every 24h # repeat
